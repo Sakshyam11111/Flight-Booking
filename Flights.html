@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tripland - Explore the World</title>
+    <link rel="stylesheet" href="Flights.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="logo">
+        <img src="img/logo.png" alt="Tripland Logo" />
+      </div>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="Flights.html" class="active">Flights</a>
+        <a href="Tour.html">Tours</a>
+        <a href="#">Visa Help</a>
+        <a href="#">Contact</a>
+        <div class="profile-dropdown">
+          <button class="profile-btn">
+            <span class="avatar">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                width="24"
+                height="24"
+              >
+                <circle cx="12" cy="7" r="5" />
+                <path d="M5 20c0-5 3-8 7-8s7 3 7 8" />
+              </svg>
+            </span>
+            Jethalal Gada
+          </button>
+          <div class="dropdown-content">
+            <a href="#">My Profile</a>
+            <a href="#">My Bookings</a>
+            <a href="#">Settings</a>
+            <a href="#">Logout</a>
+          </div>
+        </div>
+      </div>
+      <button class="mobile-menu-btn">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+
+    <!-- Hero Section with Image Transition + Form Overlay -->
+    <section class="hero-section">
+      <div class="image-container">
+        <div class="bg-image img1"></div>
+        <div class="bg-image img2"></div>
+
+        <!-- Flight search form - appears when img2 is visible -->
+        <form id="flightSearchForm" class="flight-search-form">
+          <div class="form-tabs">
+            <button type="button" class="tab active" data-tab="domestic">Domestic Flights</button>
+            <button type="button" class="tab" data-tab="international">International Flights</button>
+          </div>
+
+          <div class="form-content">
+            <div class="trip-type">
+              <label>
+                <input type="radio" name="trip" value="one-way" checked />
+                One Way
+              </label>
+              <label>
+                <input type="radio" name="trip" value="two-way" />
+                Two Way
+              </label>
+              <select id="passengers" name="passengers">
+                <option value="1">1 Passenger</option>
+                <option value="2">2 Passengers</option>
+                <option value="3">3 Passengers</option>
+                <option value="4">4 Passengers</option>
+                <option value="5+">5+ Passengers</option>
+              </select>
+            </div>
+
+            <div class="search-fields">
+              <div class="field">
+                <label>From</label>
+                <input type="text" id="from" name="from" value="Kathmandu" readonly />
+              </div>
+
+              <button type="button" class="swap-btn" id="swapLocations">↔</button>
+
+              <div class="field">
+                <label>To</label>
+                <input type="text" id="to" name="to" value="Pokhara" readonly />
+              </div>
+
+              <div class="field">
+                <label>Departure Date</label>
+                <input type="date" id="departure-date" name="departure-date" value="" />
+              </div>
+
+              <div class="field">
+                <label>Class</label>
+                <select id="class" name="class">
+                  <option value="economy">Economy</option>
+                  <option value="business">Business</option>
+                  <option value="first">First</option>
+                </select>
+              </div>
+
+              <button type="submit" class="search-btn">Search</button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- Best Flight Offers Section -->
+    <section class="offers-section">
+      <div class="offers-header">
+        <h2>Best Flight <span class="highlight">Offers</span></h2>
+        <p class="offers-subtitle">Deals so good, even your suitcase will be smiling all the way to the airport.</p>
+      </div>
+
+      <div class="offers-container-wrapper">
+        <button class="scroll-btn scroll-left" id="scrollLeft">‹</button>
+        <div class="offers-container" id="offersContainer">
+          <div class="offer-card">
+            <div class="card-image">
+              <img src="https://i.pinimg.com/1200x/2f/08/93/2f0893b8ce893066684ed154a51cca6e.jpg" alt="Kathmandu to Pokhara" />
+              <span class="badge domestic">Domestic</span>
+            </div>
+            <div class="card-content">
+              <div class="route-info">
+                <div class="location">
+                  <span class="icon">✈️</span>
+                  <span class="city">Kathmandu</span>
+                  <span class="date">12 Jul,2025</span>
+                </div>
+                <div class="arrow">→</div>
+                <div class="location">
+                  <span class="icon">✈️</span>
+                  <span class="city">Pokhara</span>
+                </div>
+              </div>
+              <div class="price-info">
+                <span class="label">Starting from</span>
+                <span class="price">NPR 6,500</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="offer-card">
+            <div class="card-image">
+              <img src="https://i.pinimg.com/1200x/b5/b9/50/b5b9508f565c91e781714445beca26e4.jpg" alt="Pokhara to Dubai" />
+              <span class="badge international">International</span>
+            </div>
+            <div class="card-content">
+              <div class="route-info">
+                <div class="location">
+                  <span class="icon">✈️</span>
+                  <span class="city">Pokhara</span>
+                  <span class="date">18 Aug,2025</span>
+                </div>
+                <div class="arrow">→</div>
+                <div class="location">
+                  <span class="icon">✈️</span>
+                  <span class="city">Dubai</span>
+                </div>
+              </div>
+              <div class="price-info">
+                <span class="label">Starting from</span>
+                <span class="price">NPR 52,400</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="offer-card">
+            <div class="card-image">
+              <img src="https://i.pinimg.com/1200x/92/05/be/9205bef51a199ed6432ae88382e63e09.jpg" alt="Biratnager to Kathmandu" />
+              <span class="badge domestic">Domestic</span>
+            </div>
+            <div class="card-content">
+              <div class="route-info">
+                <div class="location">
+                  <span class="icon">✈️</span>
+                  <span class="city">Biratnager</span>
+                  <span class="date">5 Aug,2025</span>
+                </div>
+                <div class="arrow">→</div>
+                <div class="location">
+                  <span class="icon">✈️</span>
+                  <span class="city">Kathmandu</span>
+                </div>
+              </div>
+              <div class="price-info">
+                <span class="label">Starting from</span>
+                <span class="price">NPR 6,700</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="offer-card">
+            <div class="card-image">
+              <img src="https://i.pinimg.com/736x/f5/bb/5b/f5bb5b58c0324e0135be00fa685104b0.jpg" alt="Kathmandu to Bangkok" />
+              <span class="badge international">International</span>
+            </div>
+            <div class="card-content">
+              <div class="route-info">
+                <div class="location">
+                  <span class="icon">✈️</span>
+                  <span class="city">Kathmandu</span>
+                  <span class="date">25 Sep,2025</span>
+                </div>
+                <div class="arrow">→</div>
+                <div class="location">
+                  <span class="icon">✈️</span>
+                  <span class="city">Bangkok</span>
+                </div>
+              </div>
+              <div class="price-info">
+                <span class="label">Starting from</span>
+                <span class="price">NPR 41,800</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="offer-card">
+            <div class="card-image">
+              <img src="https://i.pinimg.com/736x/2e/1a/93/2e1a93a0250c4a768b82e708b53e7364.jpg" alt="Bhairahawa to Malaysia" />
+              <span class="badge international">International</span>
+            </div>
+            <div class="card-content">
+              <div class="route-info">
+                <div class="location">
+                  <span class="icon">✈️</span>
+                  <span class="city">Bhairahawa</span>
+                  <span class="date">14 Oct,2025</span>
+                </div>
+                <div class="arrow">→</div>
+                <div class="location">
+                  <span class="icon">✈️</span>
+                  <span class="city">Malaysia</span>
+                </div>
+              </div>
+              <div class="price-info">
+                <span class="label">Starting from</span>
+                <span class="price">NPR 5,100</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <button class="scroll-btn scroll-right" id="scrollRight">›</button>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-content">
+          <div class="footer-column footer-brand">
+            <div class="footer-logo">
+              <img src="img/logo.png" alt="Tripland Logo" />
+            </div>
+            <p class="footer-description">
+              Your trusted partner for domestic and international air tickets,
+              tour packages, and comprehensive travel solutions.
+            </p>
+            <div class="social-icons">
+              <a href="#" class="social-icon" aria-label="Facebook">
+                <img
+                  src="https://cdn-icons-png.flaticon.com/512/733/733547.png"
+                  alt="Facebook"
+              /></a>
+              <a href="#" class="social-icon" aria-label="Twitter">
+                <img
+                  src="https://cdn-icons-png.flaticon.com/512/733/733579.png"
+                  alt="Twitter"
+              /></a>
+              <a href="#" class="social-icon" aria-label="LinkedIn">
+                <img
+                  src="https://cdn-icons-png.flaticon.com/512/174/174857.png"
+                  alt="LinkedIn"
+              /></a>
+              <a href="#" class="social-icon" aria-label="WhatsApp">
+                <img
+                  src="https://cdn-icons-png.flaticon.com/512/733/733585.png"
+                  alt="WhatsApp"
+              /></a>
+              <a href="#" class="social-icon" aria-label="Instagram">
+                <img
+                  src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png"
+                  alt="Instagram"
+              /></a>
+            </div>
+          </div>
+
+          <div class="footer-column">
+            <h3>Quick Links</h3>
+            <ul>
+              <li><a href="#">Home</a></li>
+              <li><a href="#">Destination</a></li>
+              <li><a href="#">Gallery</a></li>
+              <li><a href="#">Testimonial</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-column">
+            <h3>Our Services</h3>
+            <ul>
+              <li><a href="#">Air Ticket Booking</a></li>
+              <li><a href="#">Hotel Reservations</a></li>
+              <li><a href="#">Tour Packages</a></li>
+              <li><a href="#">Visa Processing</a></li>
+              <li><a href="#">Ground Transportation</a></li>
+              <li><a href="#">Corporate Travel</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-column">
+            <h3>Contact Us</h3>
+            <ul class="contact-info">
+              <li>
+                <span class="contact-icon">📍</span
+                ><span>Ratopul, Kathmandu<br />Nepal</span>
+              </li>
+              <li>
+                <span class="contact-icon">📞</span
+                ><span>+977-1-4499802<br />+977-9801126203</span>
+              </li>
+              <li>
+                <span class="contact-icon">✉️</span
+                ><span>triplandtravel@gmail.com</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>© 2025 Trip Land Travels & Tours Pvt.Ltd.All rights reserved.</p>
+          <div class="footer-links">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms & Conditions</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // Set today's date as the default for the departure date
+      document.addEventListener('DOMContentLoaded', function() {
+        const today = new Date();
+        const formattedDate = today.toISOString().split('T')[0];
+        document.getElementById('departure-date').value = formattedDate;
+        
+        // Initialize tab switching
+        const tabs = document.querySelectorAll('.tab');
+        tabs.forEach(tab => {
+          tab.addEventListener('click', function() {
+            // Remove active class from all tabs
+            tabs.forEach(t => t.classList.remove('active'));
+            // Add active class to clicked tab
+            this.classList.add('active');
+            
+            // Here you could add logic to change the form content based on the selected tab
+            const tabType = this.getAttribute('data-tab');
+            console.log('Selected tab:', tabType);
+          });
+        });
+        
+        // Initialize location swap functionality
+        const swapBtn = document.getElementById('swapLocations');
+        const fromInput = document.getElementById('from');
+        const toInput = document.getElementById('to');
+        
+        swapBtn.addEventListener('click', function() {
+          const tempValue = fromInput.value;
+          fromInput.value = toInput.value;
+          toInput.value = tempValue;
+        });
+        
+        // Initialize scroll buttons for offers section
+        const offersContainer = document.getElementById('offersContainer');
+        const scrollLeftBtn = document.getElementById('scrollLeft');
+        const scrollRightBtn = document.getElementById('scrollRight');
+        
+        scrollLeftBtn.addEventListener('click', function() {
+          offersContainer.scrollBy({
+            left: -320,
+            behavior: 'smooth'
+          });
+        });
+        
+        scrollRightBtn.addEventListener('click', function() {
+          offersContainer.scrollBy({
+            left: 320,
+            behavior: 'smooth'
+          });
+        });
+        
+        // Initialize form submission
+        const flightForm = document.getElementById('flightSearchForm');
+        flightForm.addEventListener('submit', function(e) {
+          e.preventDefault();
+          
+          // Get form data
+          const formData = new FormData(flightForm);
+          const tripType = formData.get('trip');
+          const passengers = formData.get('passengers');
+          const from = formData.get('from');
+          const to = formData.get('to');
+          const departureDate = formData.get('departure-date');
+          const travelClass = formData.get('class');
+          
+          // Here you would typically send this data to your server
+          console.log('Flight search data:', {
+            tripType,
+            passengers,
+            from,
+            to,
+            departureDate,
+            travelClass
+          });
+          
+          // For demonstration, show an alert
+          alert(`Searching for flights from ${from} to ${to} on ${departureDate}`);
+        });
+        
+        // Mobile menu toggle
+        const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+        const navLinks = document.querySelector('.nav-links');
+        
+        mobileMenuBtn.addEventListener('click', function() {
+          navLinks.classList.toggle('active');
+          this.classList.toggle('active');
+        });
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tripland - Explore the World</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="logo">
+        <img src="img/logo.png" />
+      </div>
+      <div class="nav-links">
+        <a href="#" class="active">Home</a>
+        <a href="Flights.html">Flights</a>
+        <a href="Tour.html">Tours</a>
+        <a href="#">Visa Help</a>
+        <a href="#">Contact</a>
+        <button class="profile-btn">
+          <span class="avatar"
+            ><svg
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              width="24"
+              height="24"
+            >
+              <circle cx="12" cy="7" r="5" />
+              <path d="M5 20c0-5 3-8 7-8s7 3 7 8" /></svg
+          ></span>
+          Jethalal Gada
+        </button>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <div class="hero-background"></div>
+      <div class="hero-particles"></div>
+      <div class="hero-content">
+        <div class="hero-badge">✈️ Your Journey Starts Here</div>
+        <h1>Ready to <span class="gradient-text">Explore</span> the World</h1>
+        <p class="subtitle">
+          We offer affordable air tickets, reliable visa assistance, and
+          expertly planned holiday packages — all with personal support from our
+          Kathmandu-based travel experts.
+        </p>
+        <div class="highlight-buttons">
+          <button class="highlight-btn primary">
+            <span class="icon">✦</span> Unforgettable Experiences
+          </button>
+          <button class="highlight-btn">
+            <span class="icon">🧳</span> Custom Travel Packages
+          </button>
+        </div>
+        <form class="search-form">
+          <div class="input-group">
+            <label><span class="icon">📍</span> Destination</label>
+            <select>
+              <option>Where are you going?</option>
+              <option>Pokhara, Nepal</option>
+              <option>Thamel, Kathmandu</option>
+              <option>Europe</option>
+              <option>Japan</option>
+              <option>Dubai</option>
+            </select>
+          </div>
+          <div class="input-group">
+            <label><span class="icon">👥</span> Travelers</label>
+            <select>
+              <option>1 traveler</option>
+              <option>2 travelers</option>
+              <option>3–5 travelers</option>
+              <option>6+ travelers</option>
+            </select>
+          </div>
+          <div class="input-group">
+            <label><span class="icon">📅</span> Date</label>
+            <input
+              type="text"
+              placeholder="Select dates"
+              onfocus="(this.type='date')"
+            />
+          </div>
+          <button type="submit" class="search-btn">Search</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="services" id="services">
+      <div class="services-container">
+        <h2 class="services-title"><span>Services</span> we offer</h2>
+        <div class="services-grid">
+          <div class="service-card">
+            <img
+              src="img/plane.png"
+              alt="Flight Ticketing Icon"
+              class="service-icon-img"
+            />
+            <h3>Flight Ticketing</h3>
+            <p>
+              Affordable domestic & international air tickets from Kathmandu to
+              major destinations worldwide.
+            </p>
+          </div>
+          <div class="service-card">
+            <img
+              src="img/visa.png"
+              alt="Visa Processing Icon"
+              class="service-icon-img"
+            />
+            <h3>Visa Processing</h3>
+            <p>
+              Get expert help for visa applications including UAE, India,
+              Malaysia, and more.
+            </p>
+          </div>
+          <div class="service-card">
+            <img
+              src="img/hospital.png"
+              alt="Hotel Booking Icon"
+              class="service-icon-img"
+            />
+            <h3>Hotel Booking</h3>
+            <p>
+              Reserve trusted hotels at great prices across Nepal and abroad.
+            </p>
+          </div>
+          <div class="service-card">
+            <img
+              src="img/tent.png"
+              alt="Adventure Tours Icon"
+              class="service-icon-img"
+            />
+            <h3>Adventure Tours</h3>
+            <p>
+              Plan group holidays, honeymoons, or adventure treks with ease.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="popular-destinations">
+      <div class="destinations-container">
+        <h2 class="destinations-title">Popular <span>Destinations</span></h2>
+        <p class="destinations-subtitle">
+          Inspire visually with stunning trip moments — from Himalayan
+          adventures to iconic landmarks.
+        </p>
+        <div class="destinations-grid">
+          <div class="destination-card">
+            <img
+              src="https://www.nepalecotrekking.com/public/uploads/upper-mustang-trek-2.jpg"
+              alt="Mustang Adventure"
+              class="destination-img"
+            />
+            <div class="card-overlay">
+              <h3>Mustang, Nepal</h3>
+              <div class="overlay-details">
+                <p class="duration">5 Days / 4 Nights</p>
+                <p class="description">
+                  Explore ancient monasteries, dramatic Himalayan landscapes,
+                  and hidden caves.
+                </p>
+                <p class="price">From NPR 15,500</p>
+              </div>
+            </div>
+          </div>
+          <div class="destination-card">
+            <img
+              src="https://thumbs.dreamstime.com/b/taj-mahal-reflecting-pool-sunrise-agra-india-fort-background-taj-mahal-reflecting-pool-sunrise-agra-india-362826918.jpg"
+              alt="Taj Mahal, Agra"
+              class="destination-img"
+            />
+            <div class="card-overlay">
+              <h3>Taj Mahal, Agra</h3>
+              <div class="overlay-details">
+                <p class="duration">3 Days / 2 Nights</p>
+                <p class="description">
+                  Discover the timeless beauty of the Taj Mahal and experience
+                  Mughal architecture at its finest.
+                </p>
+                <p class="price">From NPR 28,000</p>
+              </div>
+            </div>
+          </div>
+          <div class="destination-card">
+            <img
+              src="https://m.media-amazon.com/images/I/712igi38XZL._AC_UF894,1000_QL80_.jpg"
+              alt="Eiffel Tower, Paris"
+              class="destination-img"
+            />
+            <div class="card-overlay">
+              <h3>Paris, France</h3>
+              <div class="overlay-details">
+                <p class="duration">7 Days / 6 Nights</p>
+                <p class="description">
+                  Stroll along the Seine, visit the Eiffel Tower, Louvre, and
+                  enjoy the charm of Parisian cafes.
+                </p>
+                <p class="price">From NPR 145,000</p>
+              </div>
+            </div>
+          </div>
+          <div class="destination-card">
+            <img
+              src="https://res-4.cloudinary.com/jnto/image/upload/w_1000,h_667,c_fill,f_auto,fl_lossy,q_auto/v1/media/filer_public/11/7b/117bab13-b5e8-4e89-9ee1-8e66259a9dc6/20200220_003_rqvddk"
+              alt="Mount Fuji, Japan"
+              class="destination-img"
+            />
+            <div class="card-overlay">
+              <h3>Mount Fuji, Japan</h3>
+              <div class="overlay-details">
+                <p class="duration">6 Days / 5 Nights</p>
+                <p class="description">
+                  Admire the iconic Mount Fuji, explore Tokyo, Kyoto, and
+                  experience Japanese culture and cuisine.
+                </p>
+                <p class="price">From NPR 185,000</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="photo-gallery">
+      <div class="gallery-container">
+        <h2 class="gallery-title">Photo <span>Gallery</span></h2>
+        <p class="gallery-subtitle">
+          Inspire visually with stunning trip moments.
+        </p>
+        <div class="gallery-grid">
+          <div class="gallery-item tall">
+            <img src="img/photo1.png" alt="Gallery photo" />
+          </div>
+          <div class="gallery-item">
+            <img src="img/photo2.png" alt="Gallery photo" />
+          </div>
+          <div class="gallery-item">
+            <img src="img/photo3.png" alt="Gallery photo" />
+          </div>
+          <div class="gallery-item tall">
+            <img src="img/photo4.png" alt="Gallery photo" />
+          </div>
+          <div class="gallery-item">
+            <img src="img/photo5.png" alt="Gallery photo" />
+          </div>
+          <div class="gallery-item">
+            <img src="img/photo6.png" alt="Gallery photo" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="testimonials">
+      <div class="testimonials-container">
+        <h2 class="testimonials-title">Client <span>Testimonial</span></h2>
+        <p class="testimonials-subtitle">Our Happy Clients Speak for Us</p>
+        <div class="testimonials-scroll-wrapper">
+          <div class="testimonials-grid">
+            <div class="testimonial-card">
+              <div class="testimonial-header">
+                <img
+                  src="img/Ellipse 4.png"
+                  alt="Ramesh Thapa"
+                  class="testimonial-avatar"
+                />
+                <div class="testimonial-info">
+                  <h3>Ramesh Thapa</h3>
+                  <p class="location">Paurakhi, Kathmandu</p>
+                </div>
+                <div class="stars">
+                  <span class="star">★</span><span class="star">★</span
+                  ><span class="star">★</span><span class="star">★</span
+                  ><span class="star">★</span>
+                </div>
+              </div>
+              <p class="testimonial-text">
+                Tripland helped me get the cheapest flight to Dubai within
+                hours! Super friendly service and very professional.
+              </p>
+            </div>
+            <div class="testimonial-card">
+              <div class="testimonial-header">
+                <img
+                  src="img/Ellipse 4.png"
+                  alt="Anit Gurung"
+                  class="testimonial-avatar"
+                />
+                <div class="testimonial-info">
+                  <h3>Anit Gurung</h3>
+                  <p class="location">Baneshwor, Kathmandu</p>
+                </div>
+                <div class="stars">
+                  <span class="star">★</span><span class="star">★</span
+                  ><span class="star">★</span><span class="star">★</span
+                  ><span class="star empty">★</span>
+                </div>
+              </div>
+              <p class="testimonial-text">
+                I always book my Kathmandu—Pokhara flights with Tripland.
+                Reliable and quick, with no hidden charges.
+              </p>
+            </div>
+            <div class="testimonial-card">
+              <div class="testimonial-header">
+                <img
+                  src="img/Ellipse 4.png"
+                  alt="Sanjay Sharma"
+                  class="testimonial-avatar"
+                />
+                <div class="testimonial-info">
+                  <h3>Sanjay Sharma</h3>
+                  <p class="location">Lalitpur, Nepal</p>
+                </div>
+                <div class="stars">
+                  <span class="star">★</span><span class="star">★</span
+                  ><span class="star">★</span><span class="star">★</span
+                  ><span class="star">★</span>
+                </div>
+              </div>
+              <p class="testimonial-text">
+                Even during peak season, they managed to get me an international
+                ticket at an unbeatable price. Highly recommended!
+              </p>
+            </div>
+            <div class="testimonial-card">
+              <div class="testimonial-header">
+                <img
+                  src="img/Ellipse 4.png"
+                  alt="Priya Adhikari"
+                  class="testimonial-avatar"
+                />
+                <div class="testimonial-info">
+                  <h3>Priya Adhikari</h3>
+                  <p class="location">Bhaktapur, Nepal</p>
+                </div>
+                <div class="stars">
+                  <span class="star">★</span><span class="star">★</span
+                  ><span class="star">★</span><span class="star">★</span
+                  ><span class="star">★</span>
+                </div>
+              </div>
+              <p class="testimonial-text">
+                Their visa processing service is excellent! Got my Malaysia visa
+                approved without any hassle. Thank you Tripland!
+              </p>
+            </div>
+            <div class="testimonial-card">
+              <div class="testimonial-header">
+                <img
+                  src="img/Ellipse 4.png"
+                  alt="Bikash Rai"
+                  class="testimonial-avatar"
+                />
+                <div class="testimonial-info">
+                  <h3>Bikash Rai</h3>
+                  <p class="location">Pokhara, Nepal</p>
+                </div>
+                <div class="stars">
+                  <span class="star">★</span><span class="star">★</span
+                  ><span class="star">★</span><span class="star">★</span
+                  ><span class="star empty">★</span>
+                </div>
+              </div>
+              <p class="testimonial-text">
+                Booked a honeymoon package to Thailand. Everything was perfectly
+                organized from flights to hotels. Great experience!
+              </p>
+            </div>
+            <div class="testimonial-card">
+              <div class="testimonial-header">
+                <img
+                  src="img/Ellipse 4.png"
+                  alt="Maya Shrestha"
+                  class="testimonial-avatar"
+                />
+                <div class="testimonial-info">
+                  <h3>Maya Shrestha</h3>
+                  <p class="location">Patan, Nepal</p>
+                </div>
+                <div class="stars">
+                  <span class="star">★</span><span class="star">★</span
+                  ><span class="star">★</span><span class="star">★</span
+                  ><span class="star">★</span>
+                </div>
+              </div>
+              <p class="testimonial-text">
+                Best travel agency in Kathmandu! They helped me plan my Europe
+                trip within my budget. Highly professional team.
+              </p>
+            </div>
+            <div class="testimonial-card">
+              <div class="testimonial-header">
+                <img
+                  src="img/Ellipse 4.png"
+                  alt="Suresh Tamang"
+                  class="testimonial-avatar"
+                />
+                <div class="testimonial-info">
+                  <h3>Suresh Tamang</h3>
+                  <p class="location">Thamel, Kathmandu</p>
+                </div>
+                <div class="stars">
+                  <span class="star">★</span><span class="star">★</span
+                  ><span class="star">★</span><span class="star">★</span
+                  ><span class="star">★</span>
+                </div>
+              </div>
+              <p class="testimonial-text">
+                Amazing service for adventure tours! Their Everest Base Camp
+                trek package was well-organized and affordable.
+              </p>
+            </div>
+            <div class="testimonial-card">
+              <div class="testimonial-header">
+                <img
+                  src="img/Ellipse 4.png"
+                  alt="Nisha Karki"
+                  class="testimonial-avatar"
+                />
+                <div class="testimonial-info">
+                  <h3>Nisha Karki</h3>
+                  <p class="location">Butwal, Nepal</p>
+                </div>
+                <div class="stars">
+                  <span class="star">★</span><span class="star">★</span
+                  ><span class="star">★</span><span class="star">★</span
+                  ><span class="star empty">★</span>
+                </div>
+              </div>
+              <p class="testimonial-text">
+                Quick response and great customer service. They found me the
+                best hotel deals in Dubai. Will definitely book again!
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="newsletter">
+      <div class="newsletter-container">
+        <div class="newsletter-content">
+          <h2 class="newsletter-title">Join the <span>Culture</span> Crew!</h2>
+          <p class="newsletter-subtitle">
+            Get the latest travel tips, hidden gems and exclusive deals straight
+            to your inbox.
+          </p>
+          <form class="newsletter-form">
+            <input
+              type="email"
+              placeholder="Email address"
+              class="newsletter-input"
+              required
+            />
+            <button type="submit" class="newsletter-btn">Subscribe Now</button>
+          </form>
+          <p class="newsletter-privacy">Read our Privacy Policy.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-content">
+          <div class="footer-column footer-brand">
+            <div class="footer-logo">
+              <img src="img/logo.png" />
+            </div>
+            <p class="footer-description">
+              Your trusted partner for domestic and international air tickets,
+              tour packages, and comprehensive travel solutions.
+            </p>
+            <div class="social-icons">
+              <a href="#" class="social-icon"
+                ><img
+                  src="https://cdn-icons-png.flaticon.com/512/733/733547.png"
+                  alt="Facebook"
+              /></a>
+              <a href="#" class="social-icon"
+                ><img
+                  src="https://cdn-icons-png.flaticon.com/512/733/733579.png"
+                  alt="Twitter"
+              /></a>
+              <a href="#" class="social-icon"
+                ><img
+                  src="https://cdn-icons-png.flaticon.com/512/174/174857.png"
+                  alt="LinkedIn"
+              /></a>
+              <a href="#" class="social-icon"
+                ><img
+                  src="https://cdn-icons-png.flaticon.com/512/733/733585.png"
+                  alt="WhatsApp"
+              /></a>
+              <a href="#" class="social-icon"
+                ><img
+                  src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png"
+                  alt="Instagram"
+              /></a>
+            </div>
+          </div>
+
+          <div class="footer-column">
+            <h3>Quick Links</h3>
+            <ul>
+              <li><a href="#">Home</a></li>
+              <li><a href="#">Destination</a></li>
+              <li><a href="#">Gallery</a></li>
+              <li><a href="#">Testimonial</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-column">
+            <h3>Our Services</h3>
+            <ul>
+              <li><a href="#">Air Ticked Booking</a></li>
+              <li><a href="#">Home Reservations</a></li>
+              <li><a href="#">Tour Packages</a></li>
+              <li><a href="#">Visa Processing</a></li>
+              <li><a href="#">Ground Transportation</a></li>
+              <li><a href="#">Corporate Travel</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-column">
+            <h3>Contact Us</h3>
+            <ul class="contact-info">
+              <li>
+                <span class="contact-icon">📍</span
+                ><span>Ratopul, Kathmandu<br />Nepal</span>
+              </li>
+              <li>
+                <span class="contact-icon">📞</span
+                ><span>+977-1-4499802<br />+977-9801126203</span>
+              </li>
+              <li>
+                <span class="contact-icon">✉️</span
+                ><span>triplandtravel@gmail.com</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>© 2025 Trip Land Travels & Tours Pvt.Ltd.All rights reserved.</p>
+          <div class="footer-links">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms & Conditions</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      const scrollWrapper = document.querySelector(
+        ".testimonials-scroll-wrapper"
+      );
+      const grid = document.querySelector(".testimonials-grid");
+      let scrollAmount = 0;
+      const scrollSpeed = 0.5;
+
+      function autoScroll() {
+        scrollAmount += scrollSpeed;
+        if (scrollAmount >= grid.scrollWidth / 2) scrollAmount = 0;
+        scrollWrapper.scrollLeft = scrollAmount;
+        requestAnimationFrame(autoScroll);
+      }
+
+      grid.innerHTML += grid.innerHTML;
+      autoScroll();
+    </script>
+  </body>
+</html>
